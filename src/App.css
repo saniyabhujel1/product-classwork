@@ -1,0 +1,135 @@
+/* Main Application */
+
+.app {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.app h1 {
+  color: #14213d;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* Product Card */
+
+.product-card {
+  background-color: white;
+  max-width: 450px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+  text-align: left;
+}
+
+/* Samsung Mobile Image */
+
+.product-image {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 20px;
+  background-color: #f8fafc;
+  border-radius: 10px;
+}
+
+/* Product Information */
+
+.product-card h2 {
+  color: #14213d;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.brand {
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.price {
+  color: #15803d;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.discount {
+  color: #dc2626;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Product Tags */
+
+.tags {
+  margin-top: 20px;
+}
+
+.tags h3 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.tag,
+.first-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.tag {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.first-tag {
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+/* Loading Message */
+
+.loading {
+  text-align: center;
+  margin-top: 100px;
+  color: #2563eb;
+}
+
+/* Error Message */
+
+.error {
+  text-align: center;
+  margin-top: 100px;
+  color: red;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .app {
+    padding: 25px 15px;
+  }
+
+  .app h1 {
+    font-size: 25px;
+  }
+
+  .product-card {
+    padding: 20px;
+  }
+
+  .product-image {
+    height: 190px;
+  }
+}
